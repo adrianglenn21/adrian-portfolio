@@ -43,7 +43,7 @@ function ProjectGallery({ project, orderClass }: { project: Project; orderClass:
     'absolute top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-ink/70 text-white backdrop-blur transition hover:bg-ink lg:opacity-0 lg:group-hover:opacity-100 lg:focus-visible:opacity-100';
 
   return (
-    <div className={`md:col-span-7 ${orderClass}`} data-reveal>
+    <div className={`min-w-0 md:col-span-7 ${orderClass}`} data-reveal>
       <figure className="group relative overflow-hidden border border-line bg-coal" style={{ aspectRatio: project.galleryAspect ?? '16/10' }}>
         <img
           key={current.src} src={current.src} alt={current.alt}
@@ -233,7 +233,7 @@ export default function App() {
           {projects.map((p, i) => (
             <article key={p.id} aria-labelledby={`proj-${p.id}`} className="grid items-center gap-8 md:grid-cols-12 md:gap-12">
               <ProjectGallery project={p} orderClass={i % 2 ? 'md:order-2' : ''} />
-              <div className={`md:col-span-5 ${i % 2 ? 'md:order-1' : ''}`} data-reveal>
+              <div className={`min-w-0 md:col-span-5 ${i % 2 ? 'md:order-1' : ''}`} data-reveal>
                 <p className="font-mono text-xs text-muted">
                   <span className="text-signal">{p.index}</span> — {p.category.toUpperCase()}
                 </p>
