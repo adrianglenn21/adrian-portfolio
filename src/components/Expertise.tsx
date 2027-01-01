@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Plus } from 'lucide-react';
 import { expertise } from '../data/content';
+import { techIconUrl } from '../data/techIcons';
 
 export default function Expertise() {
   const [active, setActive] = useState<number | null>(0);
@@ -25,7 +26,12 @@ export default function Expertise() {
                 <p className="mb-5 max-w-xl text-sm text-muted lg:hidden">{group.summary}</p>
                 <ul className="flex flex-wrap gap-2" aria-label={`${group.title} technologies`}>
                   {group.technologies.map((t) => (
-                    <li key={t} className="border border-line px-3.5 py-1.5 font-mono text-xs text-silver transition-colors hover:border-signal hover:text-white">{t}</li>
+                    <li key={t} className="inline-flex items-center gap-2 border border-line px-3.5 py-1.5 font-mono text-xs text-silver transition-colors hover:border-signal hover:text-white">
+                      {techIconUrl(t) && (
+                        <img src={techIconUrl(t)} alt="" aria-hidden width={14} height={14} loading="lazy" decoding="async" className="h-3.5 w-3.5 shrink-0" />
+                      )}
+                      {t}
+                    </li>
                   ))}
                 </ul>
               </div>

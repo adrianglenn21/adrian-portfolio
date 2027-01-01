@@ -6,6 +6,7 @@ import { ArrowDown, ArrowUpRight, ChevronLeft, ChevronRight, Github, Linkedin, M
 import Nav from './components/Nav';
 import Expertise from './components/Expertise';
 import { profile, projects, experience, type Project } from './data/content';
+import { techIconUrl } from './data/techIcons';
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
@@ -246,7 +247,12 @@ export default function App() {
                 </div>
                 <ul className="mt-6 flex flex-wrap gap-2" aria-label={`${p.name} technology stack`}>
                   {p.stack.map((t) => (
-                    <li key={t} className="border border-line px-3 py-1.5 font-mono text-[11px] text-muted">{t}</li>
+                    <li key={t} className="inline-flex items-center gap-1.5 border border-line px-3 py-1.5 font-mono text-[11px] text-muted">
+                      {techIconUrl(t) && (
+                        <img src={techIconUrl(t)} alt="" aria-hidden width={14} height={14} loading="lazy" decoding="async" className="h-3.5 w-3.5 shrink-0" />
+                      )}
+                      {t}
+                    </li>
                   ))}
                 </ul>
                 {p.githubUrl && (
