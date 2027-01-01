@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { @apply bg-ink text-silver font-sans antialiased; }
+::selection { background: #a8e10c; color: #0a0a0b; }
+
+/* visible keyboard focus everywhere */
+:focus-visible { outline: 2px solid #a8e10c; outline-offset: 3px; }
+
+/* oversized display type */
+.display-hero { font-size: clamp(3.6rem, 15vw, 14rem); line-height: 0.84; letter-spacing: -0.02em; }
+.display-section { font-size: clamp(2.4rem, 6vw, 5rem); line-height: 0.98; letter-spacing: -0.015em; }
+
+/* initial states are only applied by JS (gsap.set), so no-JS still shows content */
+.line-mask { display: block; overflow: hidden; }
+.line-inner { display: block; will-change: transform; }
+
+.portrait { filter: grayscale(1) contrast(1.12) brightness(0.92); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
