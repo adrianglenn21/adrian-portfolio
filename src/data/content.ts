@@ -8,7 +8,7 @@ export const profile = {
   email: 'adrianglenn.atibagos@gmail.com',
   githubUrl: 'https://github.com/adrianglenn21',
   linkedinUrl: 'https://www.linkedin.com/in/adrian-glenn-atibagos-a650441b3/',
-  bio: 'Software at the edge of web, hardware and AI — IoT dashboards, computer-vision pipelines and automation, running on Linux infrastructure I manage myself.',
+  bio: 'I work where the web meets hardware and AI. IoT dashboards, computer-vision pipelines and automation, all running on Linux infrastructure I manage myself.',
   philosophy:
     'I build intelligent software systems, connected infrastructure, and automation solutions that bridge software and the physical world.',
   stats: [
@@ -30,12 +30,12 @@ export const projects: Project[] = [
   {
     id: 'aethervale', index: '01', name: 'Aethervale',
     category: '3D Game / React Three Fiber',
-    headline: 'A fully playable procedural 3D open-world in the browser — zero external assets.',
+    headline: 'A playable 3D open world in the browser, built entirely in code. No external assets.',
     description:
-      'Seeded Perlin terrain with biomes, a waterfall lake and a procedurally built timber village; wandering NPCs with dialogue, vehicles, a day/night cycle with rain, synthesized WebAudio sound, and autosave — every mesh, texture and sound generated in code at runtime.',
+      'The world is generated from a single seed: Perlin terrain with biomes, a waterfall lake, a timber village. NPCs wander and talk, vehicles drive the valley road, weather rolls in, day turns to night. Even the audio is synthesized with WebAudio. Every mesh, texture and sound is created at runtime.',
     challenge:
-      'Keeping a 60fps render loop without React re-renders: per-frame state lives in a mutable LIVE singleton outside React, Zustand updates only on discrete events, and collision reuses the same analytic terrain-height function that builds the mesh.',
-    contribution: 'Design & full build — seeded world generation, procedural village/characters/vehicles, weather and day-night systems, performance presets with adaptive resolution, and the save system.',
+      'Keeping 60fps without React re-renders in the frame loop. Per-frame state lives in a mutable LIVE singleton outside React, Zustand only updates on discrete events, and collision reuses the same analytic terrain-height function that builds the mesh.',
+    contribution: 'I designed and built the whole thing: seeded world generation, the procedural village, characters and vehicles, weather and day-night systems, performance presets with adaptive resolution, and the save system.',
     stack: ['React 19', 'TypeScript', 'Three.js', 'React Three Fiber 9', 'Zustand', 'Vite 6', 'Tailwind CSS 4'],
     status: 'Open source \u00b7 MIT',
     githubUrl: 'https://github.com/adrianglenn21/aethervale-open-world',
@@ -50,12 +50,12 @@ export const projects: Project[] = [
   {
     id: 'commitly', index: '02', name: 'Commitly',
     category: 'Dev Tool / Git Analytics',
-    headline: 'Personal Git analytics for self-hosted servers — your history never leaves your machine.',
+    headline: 'Personal Git analytics for self-hosted servers. Your history never leaves your machine.',
     description:
-      'Connects once by SSH to Gitea, Forgejo or GitLab, then mirror-syncs many repositories in the background into a local database. Dashboards, contribution calendars, streaks and trends, rule-based classification of commits into feature categories, and CSV/PDF reports.',
+      'Connect once by SSH to Gitea, Forgejo or GitLab and it mirror-syncs many repositories into a local database in the background. From there you get dashboards, contribution calendars, streaks and trends, commits classified into feature categories by rule, and CSV or PDF reports.',
     challenge:
-      'Incremental sync that never touches working copies, dedupes by commit hash, and isolates failures per repository — with credentials encrypted and stored outside the database, no SaaS and no Docker.',
-    contribution: 'Full-stack build — FastAPI ingestion/classification engine and scheduler, React/TypeScript dashboard, and report generation.',
+      'Syncing many repos without ever touching your working copies. It dedupes by commit hash and isolates failures per repository. Credentials are encrypted and stored outside the database. No SaaS, no Docker.',
+    contribution: 'I built the full stack: the FastAPI ingestion and classification engine with its scheduler, the React/TypeScript dashboard, and the report exports.',
     stack: ['Python 3.12', 'FastAPI', 'React 19', 'TypeScript', 'SQLite', 'SSH / Git'],
     status: 'Open source',
     githubUrl: 'https://github.com/adrianglenn21/commitly',
@@ -70,12 +70,12 @@ export const projects: Project[] = [
   {
     id: 'themora', index: '03', name: 'Themora.Build',
     category: 'Full-Stack / Construction Tech',
-    headline: 'Construction management from CRM to Stripe payments — one system, every role.',
+    headline: 'Construction management from CRM to Stripe payments. One system for every role.',
     description:
-      'Customer CRM, projects with budgets and milestones, field work orders with a mobile field mode, quotations, invoicing, expenses and materials, employees, documents, reporting, and a customer portal — with secure online payments via Stripe Checkout.',
+      'Themora covers the whole business: customer CRM, projects with budgets and milestones, field work orders with a mobile mode for crews on site, quotations, invoicing, expenses and materials, employees, documents and reporting. Customers get their own portal, and payments run through Stripe Checkout.',
     challenge:
-      'Six user roles (office, PMs, supervisors, field workers, accountants, customers) each seeing only what they should — plus immutable issued invoices, Decimal money math, and signature-verified Stripe webhooks.',
-    contribution: 'Full-stack build — Django REST API, React office/field/portal frontends, and the Stripe Checkout + webhook payment flow.',
+      'Six roles share one system (office staff, project managers, supervisors, field workers, accountants, customers), each seeing only what they should. Issued invoices stay immutable, money math uses Decimal, and Stripe webhooks are signature-verified.',
+    contribution: 'Full-stack build: the Django REST API, the React frontends for office, field and customer portal, and the Stripe Checkout plus webhook payment flow.',
     stack: ['Django 5', 'REST Framework', 'React 19', 'TypeScript', 'Tailwind CSS 4', 'Stripe', 'PostgreSQL-ready'],
     status: 'Open source \u00b7 MIT',
     githubUrl: 'https://github.com/adrianglenn21/themora-cms',
@@ -94,12 +94,12 @@ export const projects: Project[] = [
   {
     id: 'catturato', index: '04', name: 'Catturato',
     category: 'Marketplace / Recommendation Engine',
-    headline: 'A local photography marketplace with an Apriori engine that learns from real bookings.',
+    headline: 'A local photography marketplace, with an Apriori engine that learns from real bookings.',
     description:
-      'Customers discover verified photographers by category, location, price and rating, then book with server-side overlap checks, reviews and favourites. Photographers manage requests and earnings; admins run the platform — and recommendations come from a real Apriori association-rule engine (support / confidence / lift) trained on actual booking history, with a clearly-labelled fallback when data is thin.',
+      'Customers browse verified photographers by category, location, price and rating, then book. Overlap conflicts are checked on the server, and photographers collect reviews and favourites. Underneath sits a real Apriori association-rule engine (support, confidence, lift) trained on actual booking history. When there is not enough data yet, it falls back to popular photographers and says so plainly.',
     challenge:
-      'Role-aware sign-in without manual role selection, booking overlap conflicts enforced server-side, and honest recommendations: thresholds live in the database and are editable by admins, never hardcoded.',
-    contribution: 'Full-stack build — React/shadcn frontends for customer, photographer and admin roles, Express + Prisma API, and the pure, testable Apriori module.',
+      'Sign-in figures out your role for you, so nobody picks one manually. Booking conflicts are enforced server-side. And the recommendations stay honest: thresholds live in the database where admins can edit them, never hardcoded.',
+    contribution: 'Full-stack build: React and shadcn frontends for the customer, photographer and admin roles, the Express and Prisma API, and the Apriori module, kept pure so it can be tested on its own.',
     stack: ['React 19', 'TypeScript', 'Express', 'Prisma', 'SQLite', 'JWT', 'Tailwind CSS 4', 'shadcn/ui'],
     status: 'Open source',
     githubUrl: 'https://github.com/adrianglenn21/catturato',
@@ -140,7 +140,7 @@ export const expertise: ExpertiseGroup[] = [
   },
   {
     title: 'Data Engineering & Automation',
-    summary: 'Boring, well-tested pipelines — explicit schemas, idempotent runs, real logs.',
+    summary: 'Boring, well-tested pipelines. Explicit schemas, idempotent runs, logs you can actually debug.',
     technologies: ['Pandas', 'Data processing', 'Time-series analytics', 'Data visualisation', 'Automated reporting', 'PDF generation', 'Automation workflows'],
   },
 ];
@@ -148,22 +148,22 @@ export const expertise: ExpertiseGroup[] = [
 export interface Role { period: string; title: string; org: string; description: string; tags: string[]; }
 export const experience: Role[] = [
   {
-    period: '2025 — Present', title: 'Freelance Software Developer & DevOps', org: 'Independent',
-    description: 'Building full-stack applications, automation systems and self-hosted infrastructure for clients — spanning web platforms, IoT data pipelines, computer-vision tooling and Linux server administration on Proxmox.',
+    period: '2025 - Present', title: 'Freelance Software Developer & DevOps', org: 'Independent',
+    description: 'Building full-stack applications, automation systems and self-hosted infrastructure for clients. The work spans web platforms, IoT data pipelines, computer-vision tooling and Linux server administration on Proxmox.',
     tags: ['Full-Stack', 'DevOps', 'IoT', 'Automation'],
   },
   {
-    period: '2023 — 2025', title: 'Dolibarr & PrestaShop Developer', org: 'SAS-AIN',
-    description: 'Developed and customised ERP (Dolibarr) and e-commerce (PrestaShop) platforms: modules, integrations and storefront features in PHP/MySQL, with performance and maintenance work across production deployments.',
+    period: '2023 - 2025', title: 'Dolibarr & PrestaShop Developer', org: 'SAS-AIN',
+    description: 'Developed and customised ERP (Dolibarr) and e-commerce (PrestaShop) platforms: modules, integrations and storefront features in PHP/MySQL, plus performance and maintenance work across production deployments.',
     tags: ['PHP', 'MySQL', 'PrestaShop', 'Dolibarr'],
   },
   {
-    period: '2021 — 2023', title: 'Software Engineer', org: 'Salmet GmbH',
-    description: 'Software engineering on production systems — feature development, API and data integration, and shipping for real users through reviews and testing.',
+    period: '2021 - 2023', title: 'Software Engineer', org: 'Salmet GmbH',
+    description: 'Software engineering on production systems. Feature development, API and data integration, and shipping for real users through reviews and testing.',
     tags: ['JavaScript', 'Python', 'REST APIs'],
   },
   {
-    period: '2020 — 2021', title: 'Junior Full-Stack Developer', org: '',
+    period: '2020 - 2021', title: 'Junior Full-Stack Developer', org: '',
     description: 'Where it started: HTML/CSS/JavaScript interfaces, PHP backends and MySQL schemas. Learned the fundamentals by shipping, breaking, and fixing real systems for real clients.',
     tags: ['JavaScript', 'PHP', 'MySQL'],
   },

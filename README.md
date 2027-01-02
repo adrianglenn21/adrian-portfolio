@@ -1,4 +1,4 @@
-# Adrian — Cinematic Engineering Portfolio
+# Adrian: Cinematic Engineering Portfolio
 
 Personal portfolio of Adrian (Davao City, Philippines): full-stack development, IoT/DevOps
 infrastructure, computer vision, and AI automation.

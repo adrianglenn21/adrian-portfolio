@@ -91,7 +91,7 @@ export default function App() {
     () => {
       if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
-      // Cinematic hero entrance — masked lines rise, portrait settles, meta fades in.
+      // Cinematic hero entrance: masked lines rise, portrait settles, meta fades in.
       const tl = gsap.timeline({ defaults: { ease: 'power4.out' } });
       tl.from('.hero-line-inner', { yPercent: 115, duration: 1.1, stagger: 0.12 })
         .from('.hero-portrait', { opacity: 0, x: 60, duration: 1.2 }, '-=0.8')
@@ -190,7 +190,7 @@ export default function App() {
             </div>
             <div className="mt-4 flex items-center justify-between font-mono text-[11px] text-muted">
               <span>SCROLL</span>
-              <span className="hidden sm:inline">SOFTWARE — INFRASTRUCTURE — INTELLIGENCE</span>
+              <span className="hidden sm:inline">SOFTWARE &middot; INFRASTRUCTURE &middot; INTELLIGENCE</span>
               <span>7.0731° N / 125.6123° E</span>
             </div>
           </div>
@@ -208,8 +208,8 @@ export default function App() {
           <p className="leading-relaxed text-muted md:col-span-5 md:col-start-7" data-reveal>
             Four-plus years across the whole stack: React and TypeScript interfaces, Python and PHP
             services, Linux servers on Proxmox, PLCs and sensors speaking MQTT and Modbus, and YOLO
-            pipelines watching the physical world. The thread through all of it — systems that sense,
-            think, and automate, ending in something an operator can actually use.
+            pipelines watching the physical world. What ties it together: systems that sense,
+            think and automate, ending in something an operator can actually use.
           </p>
         </div>
         <dl className="mt-16 grid border-t border-line sm:grid-cols-3" data-reveal>
@@ -236,7 +236,7 @@ export default function App() {
               <ProjectGallery project={p} orderClass={i % 2 ? 'md:order-2' : ''} />
               <div className={`min-w-0 md:col-span-5 ${i % 2 ? 'md:order-1' : ''}`} data-reveal>
                 <p className="font-mono text-xs text-muted">
-                  <span className="text-signal">{p.index}</span> — {p.category.toUpperCase()}
+                  <span className="text-signal">{p.index}</span> / {p.category.toUpperCase()}
                 </p>
                 <h3 id={`proj-${p.id}`} className="mt-4 font-display text-4xl font-extrabold tracking-tight text-white md:text-5xl">{p.name}</h3>
                 <p className="mt-3 text-lg font-medium text-silver">{p.headline}</p>
@@ -272,7 +272,7 @@ export default function App() {
 
       {/* ---------- EXPERTISE ---------- */}
       <section id="expertise" aria-labelledby="exp-heading" className="mx-auto max-w-[1500px] px-5 py-24 md:px-10 md:py-32">
-        <SectionHead index="02 / EXPERTISE" title="Engineering expertise" note="Five disciplines, one stack — from browser to bare metal to the factory floor." />
+        <SectionHead index="02 / EXPERTISE" title="Engineering expertise" note="Five disciplines, one stack: from browser to bare metal to the factory floor." />
         <span id="exp-heading" className="sr-only">Engineering expertise</span>
         <div data-reveal><Expertise /></div>
       </section>
@@ -288,7 +288,7 @@ export default function App() {
               <p className="font-mono text-sm text-signal md:col-span-3">{r.period}</p>
               <div className="mt-2 md:col-span-6 md:mt-0">
                 <h3 className="font-display text-2xl font-bold text-white md:text-3xl">
-                  {r.title}{r.org && <span className="text-muted"> — {r.org}</span>}
+                  {r.title}{r.org && <span className="text-muted"> at {r.org}</span>}
                 </h3>
                 <p className="mt-3 max-w-xl leading-relaxed text-muted">{r.description}</p>
               </div>
@@ -309,7 +309,7 @@ export default function App() {
           </h2>
           <p className="mt-8 max-w-xl text-lg leading-relaxed text-muted" data-reveal>
             A monitoring system that needs building, infrastructure that needs taming, or automation
-            that should just work — {profile.firstName} is {profile.availability.toLowerCase()} from {profile.location}.
+            that should just work. I am {profile.availability.toLowerCase()} and based in {profile.location}.
           </p>
 
           <div className="mt-14 grid border-t border-line md:grid-cols-3" data-reveal>
