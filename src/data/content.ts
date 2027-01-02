@@ -91,6 +91,29 @@ export const projects: Project[] = [
       { src: '/projects/themora-reports.webp', alt: 'Themora reports page', position: 'top' },
     ],
   },
+  {
+    id: 'catturato', index: '04', name: 'Catturato',
+    category: 'Marketplace / Recommendation Engine',
+    headline: 'A local photography marketplace with an Apriori engine that learns from real bookings.',
+    description:
+      'Customers discover verified photographers by category, location, price and rating, then book with server-side overlap checks, reviews and favourites. Photographers manage requests and earnings; admins run the platform — and recommendations come from a real Apriori association-rule engine (support / confidence / lift) trained on actual booking history, with a clearly-labelled fallback when data is thin.',
+    challenge:
+      'Role-aware sign-in without manual role selection, booking overlap conflicts enforced server-side, and honest recommendations: thresholds live in the database and are editable by admins, never hardcoded.',
+    contribution: 'Full-stack build — React/shadcn frontends for customer, photographer and admin roles, Express + Prisma API, and the pure, testable Apriori module.',
+    stack: ['React 19', 'TypeScript', 'Express', 'Prisma', 'SQLite', 'JWT', 'Tailwind CSS 4', 'shadcn/ui'],
+    status: 'Open source',
+    githubUrl: 'https://github.com/adrianglenn21/catturato',
+    galleryAspect: '16/10',
+    images: [
+      { src: '/projects/catturato-01-login.webp', alt: 'Catturato login page with photography hero panel and role-aware sign-in', position: 'top' },
+      { src: '/projects/catturato-02-customer-dashboard.webp', alt: 'Catturato customer dashboard with upcoming and completed bookings and Apriori recommendations', position: 'top' },
+      { src: '/projects/catturato-03-discover.webp', alt: 'Catturato discover page filtering verified photographers by category, location, price, rating and availability', position: 'top' },
+      { src: '/projects/catturato-04-photographer-profile.webp', alt: 'Catturato photographer profile with portfolio gallery, services, reviews and booking form', position: 'top' },
+      { src: '/projects/catturato-05-photographer-dashboard.webp', alt: 'Catturato photographer dashboard with earnings, new requests and rating', position: 'top' },
+      { src: '/projects/catturato-06-admin-dashboard.webp', alt: 'Catturato admin dashboard with platform stats, bookings by status and latest bookings', position: 'top' },
+      { src: '/projects/catturato-07-admin-recommendations.webp', alt: 'Catturato admin recommendation engine with mined Apriori association rules and editable thresholds', position: 'top' },
+    ],
+  },
 ];
 
 export interface ExpertiseGroup { title: string; summary: string; technologies: string[]; }

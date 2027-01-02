@@ -227,7 +227,7 @@ export default function App() {
 
       {/* ---------- WORK ---------- */}
       <section id="work" aria-labelledby="work-heading" className="mx-auto max-w-[1500px] px-5 py-24 md:px-10 md:py-32">
-        <SectionHead index="01 / SELECTED WORK" title="Selected work" note="A 3D open-world, a Git analytics tool and a construction platform. Screenshots from each project; source on GitHub." />
+        <SectionHead index="01 / SELECTED WORK" title="Selected work" note="A 3D open-world, a Git analytics tool, a construction platform and a photography marketplace. Screenshots from each project; source on GitHub." />
         <span id="work-heading" className="sr-only">Selected work</span>
 
         <div className="space-y-24 md:space-y-36">

@@ -41,6 +41,8 @@ export const techIconSlug: Record<string, string> = {
   'OpenCV': 'opencv',
   'YOLO': 'ultralytics',
   'Pandas': 'pandas',
+  'Express': 'express',
+  'Prisma': 'prisma',
 };
 
 export const techIconUrl = (label: string): string | undefined => {
